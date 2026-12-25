@@ -1,0 +1,7 @@
+{
+  "file_format_version": "1.0.1",
+  "ICD": {
+    "library_path": "/usr/local/tmp/tarn/libvulkan_intel_debian.so",
+    "api_version": "1.4.363"
+  }
+}

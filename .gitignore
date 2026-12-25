@@ -1,0 +1,9 @@
+/tarn/
+/tarn-dl/
+/*.log
+*.tar.zst
+*.pkg.tar.zst
+tarn-src.tar.gz
+__pycache__/
+*.pyc
+.pwa-token
